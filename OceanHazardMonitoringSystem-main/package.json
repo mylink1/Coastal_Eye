@@ -1,0 +1,27 @@
+{
+  "name": "ocean-hazards-frontend",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "type": "module",
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.0.3",
+    "axios": "^1.4.0",
+    "framer-motion": "^12.23.19",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.544.0",
+    "plugin-react": "^0.0.1-security",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-leaflet": "^4.2.0",
+    "react-router-dom": "^7.9.1",
+    "react-toastify": "^11.0.5",
+    "socket.io-client": "^4.7.2"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

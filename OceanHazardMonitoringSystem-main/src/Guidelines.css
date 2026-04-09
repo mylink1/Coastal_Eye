@@ -1,0 +1,165 @@
+/* === Guidelines Page Styling === */
+:root{
+    overflow: auto;
+}
+
+/* --- Main Page Layout --- */
+.guidelines-page {
+  background-color: #f4f7f9;
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: #333;
+}
+
+/* --- Centered Content Container --- */
+.guidelines-container { /* Increased max-width for columns */
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+/* --- The Main Card --- */
+.guidelines-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px B30px rgba(0, 0, 0, 0.07);
+  border-top: 5px solid #0052cc;
+}
+
+/* --- Header Section (Slightly smaller margins) --- */
+.guidelines-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.guidelines-title {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: #1e293b;
+  margin-bottom: 0.5rem;
+}
+
+.guidelines-subtitle {
+  font-size: 1.1rem;
+  color: #64748b;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* --- Main Content Area (GRID LAYOUT) --- */
+.guidelines-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Creates three equal columns */
+  gap: 1.5rem; /* Space between the columns */
+}
+
+/* --- General Section Styling (Column styling) --- */
+.guidelines-section {
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid;
+  display: flex; /* Helps align content within the column */
+  flex-direction: column;
+  height: 100%; /* Makes all columns in a row the same height */
+}
+
+.section-title {
+  font-size: 1.25rem; /* Slightly smaller title for columns */
+  font-weight: 700;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid;
+}
+
+/* --- "Good" & "Bad" Section Colors (Unchanged) --- */
+.guidelines-section.is-good {
+  background-color: #f0fdf4;
+  border-color: #bbf7d0;
+}
+.good-title {
+  color: #166534;
+  border-color: #4ade80;
+}
+.guidelines-section.is-bad {
+  background-color: #fef2f2;
+  border-color: #fecaca;
+}
+.bad-title {
+  color: #b91c1c;
+  border-color: #f87171;
+}
+
+/* --- List Items --- */
+.section-items {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+.section-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+.item-icon {
+  font-size: 1.25rem;
+  margin-top: -1px;
+}
+.item-heading {
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 0.25rem;
+  font-size: 1rem;
+}
+.item-text, .consequences-list li {
+  color: #4b5563;
+  line-height: 1.6;
+  font-size: 0.95rem; /* Slightly smaller text */
+}
+
+/* --- "Good Examples" Box Styling --- */
+.item-example {
+  background-color: #dcfce7;
+  margin-top: 0.5rem;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  border-left: 4px solid #4ade80;
+}
+.item-example p {
+  font-style: italic;
+  color: #15803d;
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+/* --- Consequences List --- */
+.consequences-list {
+  list-style-position: inside;
+  padding-left: 0.25rem;
+  margin-top: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.consequences-list li::marker {
+  color: #ef4444;
+}
+.consequences-list li strong {
+  font-weight: 600;
+  color: #b91c1c;
+}
+
+/* --- Footer Text --- */
+.guidelines-footer {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+/* --- Responsive Stacking --- */
+@media (max-width: 1024px) {
+  .guidelines-content {
+    grid-template-columns: 1fr; /* Stack the columns into a single column */
+  }
+}
